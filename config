@@ -32,3 +32,6 @@ keybind = alt+shift+v=paste_from_clipboard
 keybind = alt+shift+r=start_search
 keybind = alt+shift+t=jump_to_prompt:-1
 keybind = alt+shift+w=jump_to_prompt:1
+
+# Match foot's line pitch, which is about 4% taller for the same font.
+adjust-cell-height = 5%
