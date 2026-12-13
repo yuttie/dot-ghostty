@@ -1,22 +1,36 @@
-font-family = Victor Mono
+# Ported from ~/.config/foot/foot.ini
+
+theme = rose-pine
+
+# Fonts. Ghostty sizes fallback fonts itself, so foot's per-font sizes
+# are not carried over.
+font-family = JetBrains Mono
 font-family = Noto Color Emoji
 font-family = IBM Plex Sans JP
 font-family = Source Han Sans
 font-family = Symbols Nerd Font
-font-family-bold = Victor Mono
-font-family-bold = Noto Color Emoji
-font-family-bold = IBM Plex Sans JP
-font-family-bold = Source Han Sans
-font-family-bold = Symbols Nerd Font
-font-family-italic = Victor Mono
-font-family-italic = Noto Color Emoji
-font-family-italic = IBM Plex Sans JP
-font-family-italic = Source Han Sans
-font-family-italic = Symbols Nerd Font
-font-family-bold-italic = Victor Mono
-font-family-bold-italic = Noto Color Emoji
-font-family-bold-italic = IBM Plex Sans JP
-font-family-bold-italic = Source Han Sans
-font-family-bold-italic = Symbols Nerd Font
-font-size = 9
-theme = tokyonight-storm
+font-size = 10.5
+
+# foot: weight=extrabold for the bold faces
+font-style-bold = ExtraBold
+font-style-bold-italic = ExtraBold Italic
+
+# foot: gamma-correct-blending=no
+alpha-blending = native
+
+# foot: bold-text-in-bright=palette-based
+bold-color = bright
+
+# foot: [cursor] blink=yes, beam-thickness=2.0
+cursor-style-blink = true
+adjust-cursor-thickness = 1
+
+# foot: [mouse] hide-when-typing=yes
+mouse-hide-while-typing = true
+
+# foot: [key-bindings]
+keybind = alt+shift+c=copy_to_clipboard
+keybind = alt+shift+v=paste_from_clipboard
+keybind = alt+shift+r=start_search
+keybind = alt+shift+t=jump_to_prompt:-1
+keybind = alt+shift+w=jump_to_prompt:1
