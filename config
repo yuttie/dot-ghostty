@@ -1,0 +1,37 @@
+# Ported from ~/.config/foot/foot.ini
+
+theme = rose-pine
+
+# Fonts. Ghostty sizes fallback fonts itself, so foot's per-font sizes
+# are not carried over.
+font-family = JetBrains Mono
+font-family = Noto Color Emoji
+font-family = IBM Plex Sans JP
+font-family = Source Han Sans
+font-family = Symbols Nerd Font
+font-size = 10.5
+
+# foot: weight=extrabold for the bold faces. Set as a variation rather
+# than a named style, so the fallback fonts still get their plain bold.
+font-variation-bold = wght=800
+font-variation-bold-italic = wght=800
+
+# foot: bold-text-in-bright=palette-based
+bold-color = bright
+
+# foot: [cursor] blink=yes, beam-thickness=2.0
+cursor-style-blink = true
+adjust-cursor-thickness = 1
+
+# foot: [mouse] hide-when-typing=yes
+mouse-hide-while-typing = true
+
+# foot: [key-bindings]
+keybind = alt+shift+c=copy_to_clipboard
+keybind = alt+shift+v=paste_from_clipboard
+keybind = alt+shift+r=start_search
+keybind = alt+shift+t=jump_to_prompt:-1
+keybind = alt+shift+w=jump_to_prompt:1
+
+# Match foot's line pitch, which is about 4% taller for the same font.
+adjust-cell-height = 5%
