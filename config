@@ -11,12 +11,10 @@ font-family = Source Han Sans
 font-family = Symbols Nerd Font
 font-size = 10.5
 
-# foot: weight=extrabold for the bold faces
-font-style-bold = ExtraBold
-font-style-bold-italic = ExtraBold Italic
-
-# foot: gamma-correct-blending=no
-alpha-blending = native
+# foot: weight=extrabold for the bold faces. Set as a variation rather
+# than a named style, so the fallback fonts still get their plain bold.
+font-variation-bold = wght=800
+font-variation-bold-italic = wght=800
 
 # foot: bold-text-in-bright=palette-based
 bold-color = bright
